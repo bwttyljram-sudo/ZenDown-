@@ -143,7 +143,7 @@ _error_handler.setFormatter(logging.Formatter("%(message)s"))
 logging.getLogger().addHandler(_error_handler)  # يلتقط من كل اللوقرز، مو بس بتاعنا
 
 TOKEN = os.environ.get("BOT_TOKEN")
-CHANNEL = "@Zenox_Tols"
+CHANNEL = "@Zenox_ToX"
 # الدفع بنجوم تيليجرام متوقف نهائياً (سنعالج المدفوعات داخل تطبيق ZenDown بالعملات الرقمية). STARS_PAY=1 يعيده.
 STARS_PAY = os.environ.get("STARS_PAY", "0").strip().lower() in ("1", "true", "yes", "on")
 STARS_NOTICE = ("⏸ <b>تم إيقاف الاشتراكات والدفع بنجوم تيليجرام</b>\n\n"
@@ -152,7 +152,7 @@ STARS_NOTICE = ("⏸ <b>تم إيقاف الاشتراكات والدفع بنج
                 "📢 سنعلن عن إطلاقه في قناتنا " + CHANNEL + "\n"
                 "والبوت يبقى مجانياً للتحميل كما هو 💙")
 STARS_NOTICE_SHORT = "تم إيقاف الدفع بالنجوم. نعمل على تطبيق ZenDown (APK) وسيكون الدفع فيه بالعملات الرقمية. تابع قناتنا."
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "8758775867"))
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "9265728630"))
 
 # ملف كوكيز اختياري - لو رفعته كـ Secret File بـ Render باسم cookies.txt
 # بيُستخدم تلقائياً لتجاوز حظر تيك توك، بدون أي تعديل إضافي بالكود
