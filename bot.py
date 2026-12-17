@@ -1766,7 +1766,7 @@ def _app_row(text="🚀 فتح تطبيق ZenDown"):
     return [InlineKeyboardButton(text, web_app=WebAppInfo(url=u), style="primary")]
 
 # ================== إعلان تطبيق ZenDown (صورة + نص قصير + رابط منشور القناة) ==================
-APK_POST_URL = os.environ.get("APK_POST_URL", "https://t.me/ZenoX_ToX/11")
+APK_POST_URL = os.environ.get("APK_POST_URL", "https://t.me/ZenoX_ToX/20")
 AD_IMAGE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ad_zendown.jpg")
 AD_FILE_ID = None            # بعد أول إرسال نحفظ file_id فتصير الصورة فورية بدون رفع
 AD_COOLDOWN = {"fail": 3 * 3600}   # الفشل: مرة كل 3 ساعات لنفس المستخدم (يوتيوب يظهر دائماً لأنه طلب مباشر)
